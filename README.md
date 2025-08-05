@@ -4,7 +4,7 @@
 
 ## Introduction
 
-After performing data cleaning for [my SQL project](https://github.com/jantohidalca/SQL_Project-Company_layoffs_Apr_2025), I decided to dive deeper into the dataset using Python for analysis. This project focuses on global tech layoffs, examining trends, causes, and impacts across companies worldwide.
+After performing data cleaning for [my SQL project](https://github.com/jantohidalca/SQL_Project-Company_layoffs_Apr_2025), I decided to dive deeper into the dataset using Python for analysis. This project particularly focuses on global tech layoffs, examining trends, causes, and impacts across companies worldwide.
 
 ### Crucial questions to analyze
 
